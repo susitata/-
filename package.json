@@ -1,0 +1,14 @@
+{
+  "name": "zhihuishu-auto",
+  "version": "1.0.0",
+  "description": "智慧树课程自动观看脚本 - 模拟人类学习行为",
+  "main": "zhihuishu-auto.js",
+  "scripts": {
+    "start": "node zhihuishu-auto.js"
+  },
+  "dependencies": {
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "puppeteer": "^22.0.0"
+  }
+}

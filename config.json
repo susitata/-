@@ -1,0 +1,46 @@
+{
+  "_comment": "========== 智慧树自动化脚本配置文件 ==========",
+
+  "credentials": {
+    "username": "",
+    "password": "",
+    "_note": "留空则在运行时手动输入，填写则自动登录"
+  },
+
+  "course": {
+    "targetUrl": ""
+  },
+
+  "behavior": {
+    "minSpeed": 1.0,
+    "maxSpeed": 1.5,
+    "speedChangeIntervalSec": 30,
+    "mouseWiggleProbability": 0.15,
+    "pageStayDelayMinSec": 2,
+    "pageStayDelayMaxSec": 4,
+    "popupResponseDelayMinSec": 2,
+    "popupResponseDelayMaxSec": 5,
+    "healthCheckIntervalSec": 30,
+    "videoStuckThresholdSec": 60
+  },
+
+  "browser": {
+    "headless": false,
+    "width": 1366,
+    "height": 768,
+    "useEdgeProfile": false
+  },
+
+  "selectors": {
+    "videoElement": "video",
+    "qualityButton": "[class*='quality'], [class*='definition'], [class*='clarity']",
+    "lowQualityOption": "[class*='fluent'], [class*='smooth'], [class*='low']",
+    "confirmPopup": "[class*='confirm'], [class*='dialog'], [class*='popup'], [class*='modal']",
+    "continueButton": "button[class*='continue'], button[class*='confirm'], [class*='continue-btn']",
+    "quizOption": "input[type='radio'], [class*='option'], label:has(input[type='radio'])",
+    "quizSubmit": "button[class*='submit'], button[class*='confirm']",
+    "courseList": "[class*='course-item'], [class*='chapter'], [class*='lesson'], [class*='section']",
+    "incompleteFlag": "[class*='unfinished'], [class*='incomplete'], [class*='not-studied']",
+    "nextButton": "[class*='next'], [class*='continue']"
+  }
+}

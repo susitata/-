@@ -1,0 +1,12 @@
+node_modules/
+.browser-profile/
+.claude/
+captcha/
+log.txt
+state.json
+debug_screenshot.png
+*.log
+cookies.json
+zhihuishu\.bp-test/
+.bp-test/
+.claude/
